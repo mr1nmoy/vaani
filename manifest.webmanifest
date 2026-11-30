@@ -1,0 +1,16 @@
+{
+  "name": "Vaani — voice notes for ASHA visits",
+  "short_name": "Vaani",
+  "description": "Talk about a household visit. Vaani turns it into a visit record and follow-up tasks you confirm.",
+  "start_url": "./#/today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "en-IN",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,11 @@
+# Start Vaani with one command from this folder:  docker compose up --build
+# Then open http://localhost:8080
+services:
+  vaani:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: vaani:latest
+    ports:
+      - "8080:80"
+    restart: unless-stopped
