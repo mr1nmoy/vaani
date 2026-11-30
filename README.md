@@ -91,7 +91,7 @@ Saving stays locked until these are confirmed. The parser is tuned to the demo v
 | File | What it holds |
 |---|---|
 | `app/index.html`, `manifest.webmanifest`, `sw.js` | PWA shell; the service worker caches the app for offline use |
-| `app/styles.css` | Built on `DESIGN-miro.md`: white canvas, Noto Sans (Roobert PRO fallback) + Noto Sans Devanagari, black pill CTAs, canary-yellow brand mark and active tab, sticky-note pastel quick-action cards, soft-yellow tags for things to confirm, brand blue `#4262ff` for voice, links and focus |
+| `app/styles.css` | App styling, color palette, typography, and component layouts |
 | `app/art.js` | Hand-drawn SVG illustrations (ASHA worker, village, diya, toran, trophy), icons, and the street-map style ward map. Routes on the map follow the roads (shortest path on a small road network) |
 | `app/i18n.js` | English and Hindi UI strings |
 | `app/data.js` | Fictional households, visits and tasks |
